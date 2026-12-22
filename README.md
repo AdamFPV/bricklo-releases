@@ -1,5 +1,5 @@
-﻿# BrickPrint downloads
+# Bricklo downloads
 
-Downloads for [BrickPrint](https://brickprint.pages.dev). Get the latest version under [Releases](https://github.com/AdamFPV/brickprint-releases/releases/latest).
+Downloads for [Bricklo](https://bricklo.app), which prints missing pieces and your own brick builds that clutch. Get the latest version under [Releases](https://github.com/AdamFPV/bricklo-releases/releases/latest).
 
-LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse this product.
+Bricklo is independent software for personal, non-commercial use. LEGO® is a trademark of the LEGO Group, which does not sponsor, authorize or endorse Bricklo.
